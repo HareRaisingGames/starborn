@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 6fad012cda13f314c85c5eba44d70980
+guid: 0c0b1567afc4fb54289baf65238bc88e
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -43,7 +43,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -108,18 +108,106 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: pixie_beta_1_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 205
+        width: 562
+        height: 800
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b870500de64214ebd68e0e8a0e47c6
+      internalID: 931624187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixie_beta_1_1
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 178
+        width: 473
+        height: 825
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edce86b838458db48972cae9172ff1c8
+      internalID: -1625966924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixie_beta_1_2
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 122
+        width: 51
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008f1eea523243f4883a3aa3a727cdfc
+      internalID: -1300645329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixie_beta_1_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 114
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f98bde8ad822c94eaeb1677efce37d8
+      internalID: -2132995178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: b9d1c514a60e53942942e040655fc2c2
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      pixie_beta_1_0: 931624187
+      pixie_beta_1_1: -1625966924
+      pixie_beta_1_2: -1300645329
+      pixie_beta_1_3: -2132995178
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

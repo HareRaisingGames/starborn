@@ -2,12 +2,31 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using Starborn.InputSystem;
+using UnityEngine.InputSystem;
 
 namespace Starborn.SecuritySmash
 {
     public class SecuritySmash : Minigame
     {
-
+        [Header("Security Smash")]
+        public PixieBatter pixie;
+        public GameObject postProcessingController;
+        [Header("Materials")]
+        public Material pixieMaterialLit;
+        public Material pixieMaterialUnlit;
+        public Material pixieEyeMaterialLit;
+        public Material pixieEyeMaterialUnlit;
+        public Material robotMaterialLit;
+        public Material robotMaterialUnlit;
+        public Material robotEyeMaterialLit;
+        public Material robotEyeMaterialUnlit;
+        public Material bgMaterialLit;
+        public Material bgMaterialUnlit;
+        public override void onA(InputAction.CallbackContext context)
+        {
+            base.onA(context);
+            pixie.Swing();
+        }
     }
 
     public class SmallDrone : RhythmEvent

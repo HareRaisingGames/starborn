@@ -53,3 +53,6 @@ TagManager:
   - name: Player
     uniqueID: 1796143003
     locked: 0
+  - name: Glass
+    uniqueID: 313604871
+    locked: 0

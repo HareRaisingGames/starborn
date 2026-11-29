@@ -62,3 +62,18 @@ public static partial class MusicUtils
         return null;
     }
 }
+
+public static partial class SoundUtils
+{
+    public static AudioSource CreateSFXAudioSource(AudioClip clip, string name = "SFX", Transform parent = null)
+    {
+        GameObject audioGO = new GameObject(name);
+        AudioSource audio = audioGO.AddComponent<AudioSource>();
+        audio.clip = clip;
+        audio.playOnAwake = false;
+        audio.loop = false;
+        MixerSettings.SetAudioGroup(audio, "SongSFX");
+        if(parent != null) audioGO.transform.parent = parent;
+        return audio;
+    }
+}
