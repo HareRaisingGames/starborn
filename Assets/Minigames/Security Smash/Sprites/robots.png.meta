@@ -176,10 +176,10 @@ TextureImporter:
       name: robots_3
       rect:
         serializedVersion: 2
-        x: 946
-        y: 849
-        width: 38
-        height: 156
+        x: 942
+        y: 934
+        width: 31
+        height: 70
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -261,9 +261,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 520
-        y: 771
-        width: 74
-        height: 74
+        y: 770
+        width: 82
+        height: 75
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -345,9 +345,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 854
-        y: 667
-        width: 82
-        height: 75
+        y: 668
+        width: 74
+        height: 74
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -429,7 +429,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 916
-        y: 598
+        y: 599
         width: 59
         height: 49
       alignment: 0
@@ -449,10 +449,10 @@ TextureImporter:
       name: robots_16
       rect:
         serializedVersion: 2
-        x: 173
-        y: 509
-        width: 166
-        height: 29
+        x: 314
+        y: 383
+        width: 38
+        height: 156
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -470,10 +470,10 @@ TextureImporter:
       name: robots_17
       rect:
         serializedVersion: 2
-        x: 359
-        y: 468
-        width: 31
-        height: 70
+        x: 412
+        y: 436
+        width: 133
+        height: 114
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -491,7 +491,7 @@ TextureImporter:
       name: robots_18
       rect:
         serializedVersion: 2
-        x: 412
+        x: 565
         y: 434
         width: 122
         height: 116
@@ -512,10 +512,10 @@ TextureImporter:
       name: robots_19
       rect:
         serializedVersion: 2
-        x: 554
-        y: 440
-        width: 119
-        height: 110
+        x: 916
+        y: 538
+        width: 44
+        height: 41
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -533,10 +533,10 @@ TextureImporter:
       name: robots_20
       rect:
         serializedVersion: 2
-        x: 916
-        y: 537
-        width: 44
-        height: 41
+        x: 20
+        y: 384
+        width: 119
+        height: 110
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -546,6 +546,48 @@ TextureImporter:
       bones: []
       spriteID: ca6b4d57eac9e1b49bd5fa646950bac4
       internalID: -250142943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robots_21
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 422
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 475c87a12fdae094f8937f753704fd6c
+      internalID: -1729108306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: robots_22
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 387
+        width: 166
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6804479135eb3d24cb79ca14304e0335
+      internalID: 94210178
       vertices: []
       indices: 
       edges: []
@@ -575,6 +617,8 @@ TextureImporter:
       robots_19: -620253362
       robots_2: 998819140
       robots_20: -250142943
+      robots_21: -1729108306
+      robots_22: 94210178
       robots_3: -731539405
       robots_4: -415200745
       robots_5: 222823119

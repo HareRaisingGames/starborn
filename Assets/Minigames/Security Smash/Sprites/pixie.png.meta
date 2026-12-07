@@ -135,9 +135,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 924
-        y: 1101
-        width: 562
-        height: 800
+        y: 1120
+        width: 847
+        height: 781
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,10 +155,10 @@ TextureImporter:
       name: pixie_2
       rect:
         serializedVersion: 2
-        x: 1506
-        y: 1486
-        width: 822
-        height: 414
+        x: 1791
+        y: 1147
+        width: 677
+        height: 754
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -176,10 +176,10 @@ TextureImporter:
       name: pixie_3
       rect:
         serializedVersion: 2
-        x: 1505
-        y: 1027
-        width: 400
-        height: 439
+        x: 2487
+        y: 1127
+        width: 593
+        height: 773
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -197,10 +197,10 @@ TextureImporter:
       name: pixie_4
       rect:
         serializedVersion: 2
-        x: 1925
-        y: 1268
-        width: 219
-        height: 198
+        x: 3099
+        y: 1101
+        width: 562
+        height: 800
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,10 +218,10 @@ TextureImporter:
       name: pixie_5
       rect:
         serializedVersion: 2
-        x: 1925
-        y: 1094
-        width: 170
-        height: 154
+        x: 3681
+        y: 1311
+        width: 259
+        height: 589
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -239,10 +239,10 @@ TextureImporter:
       name: pixie_6
       rect:
         serializedVersion: 2
-        x: 2116
-        y: 1099
-        width: 164
-        height: 149
+        x: 924
+        y: 834
+        width: 197
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -260,10 +260,10 @@ TextureImporter:
       name: pixie_7
       rect:
         serializedVersion: 2
-        x: 924
-        y: 949
-        width: 225
-        height: 133
+        x: 1141
+        y: 930
+        width: 256
+        height: 170
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -281,10 +281,10 @@ TextureImporter:
       name: pixie_8
       rect:
         serializedVersion: 2
-        x: 1168
-        y: 963
-        width: 114
-        height: 118
+        x: 1418
+        y: 902
+        width: 219
+        height: 198
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -302,10 +302,10 @@ TextureImporter:
       name: pixie_9
       rect:
         serializedVersion: 2
-        x: 1302
-        y: 974
-        width: 121
-        height: 107
+        x: 1656
+        y: 982
+        width: 114
+        height: 118
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -323,10 +323,10 @@ TextureImporter:
       name: pixie_10
       rect:
         serializedVersion: 2
-        x: 1583
-        y: 418
-        width: 259
-        height: 589
+        x: 1791
+        y: 693
+        width: 822
+        height: 414
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -344,10 +344,10 @@ TextureImporter:
       name: pixie_11
       rect:
         serializedVersion: 2
-        x: 1862
-        y: 741
-        width: 197
-        height: 266
+        x: 2632
+        y: 668
+        width: 400
+        height: 439
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -365,10 +365,10 @@ TextureImporter:
       name: pixie_12
       rect:
         serializedVersion: 2
-        x: 2079
-        y: 905
-        width: 146
-        height: 169
+        x: 3051
+        y: 949
+        width: 225
+        height: 133
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -386,10 +386,10 @@ TextureImporter:
       name: pixie_13
       rect:
         serializedVersion: 2
-        x: 2246
-        y: 937
-        width: 142
-        height: 142
+        x: 3296
+        y: 927
+        width: 170
+        height: 154
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -407,10 +407,10 @@ TextureImporter:
       name: pixie_14
       rect:
         serializedVersion: 2
-        x: 19
-        y: 141
-        width: 847
-        height: 781
+        x: 3487
+        y: 912
+        width: 146
+        height: 169
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -428,10 +428,10 @@ TextureImporter:
       name: pixie_15
       rect:
         serializedVersion: 2
-        x: 886
-        y: 168
-        width: 677
-        height: 754
+        x: 3681
+        y: 949
+        width: 345
+        height: 342
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -449,10 +449,10 @@ TextureImporter:
       name: pixie_16
       rect:
         serializedVersion: 2
-        x: 2078
-        y: 743
-        width: 154
-        height: 141
+        x: 20
+        y: 814
+        width: 121
+        height: 107
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -470,10 +470,10 @@ TextureImporter:
       name: pixie_17
       rect:
         serializedVersion: 2
-        x: 1863
-        y: 551
-        width: 256
-        height: 170
+        x: 161
+        y: 847
+        width: 53
+        height: 74
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -491,10 +491,10 @@ TextureImporter:
       name: pixie_18
       rect:
         serializedVersion: 2
-        x: 886
-        y: 74
-        width: 53
-        height: 74
+        x: 239
+        y: 830
+        width: 47
+        height: 62
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -512,10 +512,10 @@ TextureImporter:
       name: pixie_19
       rect:
         serializedVersion: 2
-        x: 964
-        y: 57
-        width: 47
-        height: 62
+        x: 306
+        y: 835
+        width: 122
+        height: 86
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -533,10 +533,10 @@ TextureImporter:
       name: pixie_20
       rect:
         serializedVersion: 2
-        x: 1031
-        y: 62
-        width: 122
-        height: 86
+        x: 448
+        y: 858
+        width: 51
+        height: 63
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -554,10 +554,10 @@ TextureImporter:
       name: pixie_21
       rect:
         serializedVersion: 2
-        x: 1173
-        y: 85
-        width: 51
-        height: 63
+        x: 534
+        y: 850
+        width: 43
+        height: 49
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -575,10 +575,10 @@ TextureImporter:
       name: pixie_22
       rect:
         serializedVersion: 2
-        x: 1259
-        y: 77
-        width: 43
-        height: 49
+        x: 3052
+        y: 780
+        width: 164
+        height: 149
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -596,10 +596,10 @@ TextureImporter:
       name: pixie_23
       rect:
         serializedVersion: 2
-        x: 1583
-        y: 56
-        width: 345
-        height: 342
+        x: 3653
+        y: 788
+        width: 154
+        height: 141
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -609,6 +609,27 @@ TextureImporter:
       bones: []
       spriteID: f6480858e0ba9c044a90e517fef1b546
       internalID: 586268134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixie_24
+      rect:
+        serializedVersion: 2
+        x: 3828
+        y: 787
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8baf06040327041b677ea290ab97c2
+      internalID: 83826111
       vertices: []
       indices: 
       edges: []
@@ -641,6 +662,7 @@ TextureImporter:
       pixie_21: 2137111014
       pixie_22: -1000868939
       pixie_23: 586268134
+      pixie_24: 83826111
       pixie_3: 2113025327
       pixie_4: -1654626773
       pixie_5: -763804091

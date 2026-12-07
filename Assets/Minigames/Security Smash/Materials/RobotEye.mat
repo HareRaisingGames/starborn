@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: RobotEye
-  m_Shader: {fileID: -6465566751694194690, guid: 16480c3627aef2347ab088f4b9210489, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 238e9fbda04487447ab07e3033b19e51, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -66,12 +66,13 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _Activate: 0
     - _EnableExternalAlpha: 0
     - _Fuzziness: 0
     - _Range: 1
     m_Colors:
     - _Blue_Replacement: {r: 0.31132078, g: 0, b: 0.058957092, a: 1}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0, g: 0, b: 0, a: 1}
     - _Flip: {r: 1, g: 1, b: 1, a: 1}
     - _Green_Replacement: {r: 1, g: 0.545006, b: 0.53333336, a: 1}
     - _Red_Replacement: {r: 1, g: 0, b: 0.3304162, a: 1}

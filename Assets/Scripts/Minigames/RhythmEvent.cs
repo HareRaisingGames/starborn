@@ -108,6 +108,12 @@ namespace Starborn.InputSystem
                 if(input != null)
                     input.Update(time);
             }
+
+            public void DisableInput()
+            {
+                if(input != null)
+                    input.Disable();
+            }
         }
 
         //This is the standard event diagram
