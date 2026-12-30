@@ -124,6 +124,7 @@ namespace Starborn.InputSystem
         //This is where all the inputs will be recorded
         private List<RhythmInput> inputs = new List<RhythmInput>();
 
+        public List<RhythmInput> inputDisplay => inputs;
 
         public RhythmEvent()
         {

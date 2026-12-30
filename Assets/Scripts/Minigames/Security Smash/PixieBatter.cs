@@ -35,7 +35,8 @@ namespace Starborn.SecuritySmash
         AudioSource swingSource;
         public AudioClip downClip;
         AudioSource downSource;
-
+        public AudioClip attacked;
+        AudioSource attackedSource;
         protected bool isSpecialAnimation = false;
         [HideInInspector]
         public float bpmSpeed = 120;
@@ -86,6 +87,7 @@ namespace Starborn.SecuritySmash
             ///Sound Effects
             if(swingClip != null) swingSource = SoundUtils.CreateSFXAudioSource(swingClip, "Swing", audioParent);
             if(downClip != null) downSource = SoundUtils.CreateSFXAudioSource(downClip, "Down", audioParent);
+            if(attacked != null) attackedSource = SoundUtils.CreateSFXAudioSource(attacked, "Attacked", audioParent);
         }
 
         public void IdleBounce(int i)
@@ -105,8 +107,8 @@ namespace Starborn.SecuritySmash
         // Update is called once per frame
         void Update()
         {
-            AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
             animator.speed = bpmSpeed / 120;
+            AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
             if(!stateInfo.IsName(idleName))
             {
                 // animator.speed = 1;
@@ -117,6 +119,23 @@ namespace Starborn.SecuritySmash
                         Idle();
                     }
                 }
+
+                if(damaged != null && stateInfo.IsName(damaged.name))
+                {
+                    if(stateInfo.normalizedTime >= 0.3f)
+                    {
+                        _canSwing = true;
+                        isSpecialAnimation = false;
+                    }
+                }
+
+                if(down != null && stateInfo.IsName(down.name))
+                {
+                    if(stateInfo.normalizedTime >= 0.75f)
+                    {
+                        _thalBots = false;
+                    }
+                }
             }
             else
             {
@@ -125,14 +144,6 @@ namespace Starborn.SecuritySmash
                     if(stateInfo.normalizedTime >= 2.25f)
                     {
                         isSpecialAnimation = false;
-                    }
-                }
-
-                if(damaged != null && !stateInfo.IsName(damaged.name))
-                {
-                    if(stateInfo.normalizedTime >= 0.75f)
-                    {
-                        _canSwing = true;
                     }
                 }
             }
@@ -172,6 +183,9 @@ namespace Starborn.SecuritySmash
         {
             animator.Play(damaged.name, 0, 0f);
             _canSwing = false;
+            _thalBots = false;
+            isSpecialAnimation = true;
+            if(attackedSource != null) attackedSource.Play();
         }
     }
 }

@@ -132,6 +132,11 @@ namespace Starborn.GreatEscape
                 // if(downCall != null) downCall.pitch = Conductor.instance.songBpm / 120f;
             };
 
+            // Debug.Log(objectStartPosition);
+            // Debug.Log(objectEndPosition);
+            // Debug.Log(totalDistance);
+            // Debug.Log(standardSpeed);
+
         }
 
         Tween<float> jumpTween;
@@ -320,6 +325,7 @@ namespace Starborn.GreatEscape.Templates
             if (game.bugzTemplate != null) y = game.bugzTemplate.transform.position.y;
             timeCallback += (value) =>
             {
+                // Debug.Log(game.standardSpeed);
                 float x = game.bugzTemplate.transform.position.x - ((value + Conductor.instance.crochet * 1.25f) * game.standardSpeed);
                 test.transform.position = new Vector3(x, y, test.transform.position.z);
             };

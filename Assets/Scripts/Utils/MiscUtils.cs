@@ -72,4 +72,32 @@ public static class MiscUtils
         bounds.SetMinMax(worldMin, worldMax);
         return bounds;
     }
+
+    public static bool CompareMaterials(Renderer a, Renderer b)
+    {
+        string nameA = a.sharedMaterial.name.Replace(" (Instance)", "");
+        string nameB = b.sharedMaterial.name.Replace(" (Instance)", "");
+        return nameA == nameB;
+    }
+
+    public static bool CompareMaterials(Renderer a, Material b)
+    {
+        string nameA = a.sharedMaterial.name.Replace(" (Instance)", "");
+        string nameB = b.name.Replace(" (Instance)", "");
+        return nameA == nameB;
+    }
+
+    public static bool CompareMaterials(Material a, Renderer b)
+    {
+        string nameA = a.name.Replace(" (Instance)", "");
+        string nameB = b.sharedMaterial.name.Replace(" (Instance)", "");
+        return nameA == nameB;
+    }
+
+    public static bool CompareMaterials(Material a, Material b)
+    {
+        string nameA = a.name.Replace(" (Instance)", "");
+        string nameB = b.name.Replace(" (Instance)", "");
+        return nameA == nameB;
+    }
 }

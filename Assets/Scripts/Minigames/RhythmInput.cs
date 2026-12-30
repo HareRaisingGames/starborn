@@ -412,11 +412,24 @@ namespace Starborn.InputSystem
             disposed = true;
         }
 
-        bool enabled = false;
+        public void TurnOff()
+        {
+            turnOff = true;
+        }
 
+        public void TurnOn()
+        {
+            turnOff = false;
+        }
+
+        bool enabled = false;
+        bool turnOff;
         bool found;
         public void Update(float time)
         {
+            if(turnOff)
+                return;
+
             if (mustHit)
             {
                 curHit = time;
@@ -451,7 +464,6 @@ namespace Starborn.InputSystem
 
         public void OnMiss()
         {
-            Debug.Log("Ack!");
             if (_canPlay)
             {
                 Debug.Log("Ack!");

@@ -9,9 +9,12 @@ namespace Starborn.SecuritySmash
     {
         public AnimationClip launch;
         public float landY;
-
+        public AudioClip landSFX;
+        protected AudioSource landSource;
         public AudioClip hitSFX;
         protected AudioSource hitSource;
+
+        protected AudioSource dodgeSource;
 
         public ParticleSystem innards;
 
@@ -24,10 +27,15 @@ namespace Starborn.SecuritySmash
         {
             base.Start();
             if (hitSFX != null) hitSource = SoundUtils.CreateSFXAudioSource(hitSFX, "Hit", transform);
+            if (landSFX != null) landSource = SoundUtils.CreateSFXAudioSource(landSFX, "Land", transform);
+
+            AudioClip dodgeFX = MusicUtils.GetRandomClip("Audio/Security Smash/Robots/Dodge", "dodge");
+            if (dodgeFX != null) dodgeSource = SoundUtils.CreateSFXAudioSource(dodgeFX, "Dodge", transform);
         }
 
         public void FallFromTheSky(float time)
         {
+            if (landSource != null) landSource.Play();
             TweenManager.YTween(gameObject, transform.position.y, landY, time, Eases.Linear, delegate ()
             {
                 transform.position = new Vector3(transform.position.x, landY, transform.position.z);
@@ -39,6 +47,7 @@ namespace Starborn.SecuritySmash
         public Tween<float> rotationTween;
         public void Launch(float time, float y = 0)
         {
+            activated = true;
             CallOut();
             float startY = transform.position.y;
             xTween = TweenManager.XTween(gameObject, transform.position.x, finalX, time, Eases.EaseOutInQuad, delegate ()
@@ -93,7 +102,7 @@ namespace Starborn.SecuritySmash
                 // container.angularDrag = angularDrag;
                 container.AddForce(new Vector2(0.5f, 2f) * force, ForceMode2D.Impulse);
                 container.AddTorque(torqueStrength / 100f, ForceMode2D.Impulse);
-                Debug.Log("Done!");
+                // Debug.Log("Done!");
             }
             else
             {
@@ -130,28 +139,29 @@ namespace Starborn.SecuritySmash
                     if (yTween != null) yTween.FullKill();
                     if (rotationTween != null) rotationTween.FullKill();
 
+                    if(dodgeSource != null) dodgeSource.Play();
+
                     transform.position = new Vector3(transform.position.x + 1f, transform.position.y + 1f, transform.position.z);
                     secondAttackAngle = Vector2.SignedAngle(pixie.target.position, transform.position);
                     transform.rotation = Quaternion.Euler(0, 0, secondAttackAngle);
-                    secondAttackDirection = (pixie.target.position - transform.position).normalized;
+                    direction = (pixie.target.position - transform.position).normalized;
                 }
             }
         }
 
         public void AttackSprite(float time)
         {
-            attackTween = TweenManager.PositionTween(gameObject, transform.position, new Vector3(transform.position.x - secondAttackDirection.x * 0.5f,
-            transform.position.y - secondAttackDirection.y * 0.5f, transform.position.z), time, Eases.EaseOutCubic, delegate ()
+            attackTween = TweenManager.PositionTween(gameObject, transform.position, new Vector3(transform.position.x - direction.x * 0.5f,
+            transform.position.y - direction.y * 0.5f, transform.position.z), time, Eases.EaseOutCubic, delegate ()
             {
-                attackTween = TweenManager.PositionTween(gameObject, transform.position, new Vector3(transform.position.x + secondAttackDirection.x * 50f,
-                    transform.position.y + secondAttackDirection.y * 50f, transform.position.z), 0.5f, Eases.EaseInCubic);
+                attackTween = TweenManager.PositionTween(gameObject, transform.position, new Vector3(transform.position.x + direction.x * 50f,
+                    transform.position.y + direction.y * 50f, transform.position.z), 0.5f, Eases.EaseInCubic);
             });
 
         }
 
         Tween<Vector3> attackTween;
         protected float secondAttackAngle;
-        protected Vector2 secondAttackDirection;
 
         IEnumerator DamagedAfterMiss()
         {
@@ -222,7 +232,7 @@ namespace Starborn.SecuritySmash
                         innards.Play();
                     }
                     innards.transform.parent = null;
-                    secondAttackDirection = (pixie.target.position - transform.position).normalized;
+                    direction = (pixie.target.position - transform.position).normalized;
                     // AttackSprite(Conductor.instance.crochet * 0.25f);
                 }
             }
@@ -251,6 +261,15 @@ namespace Starborn.SecuritySmash
             foreach (ParticleSystem system in explosions)
             {
                 system.Play();
+                var main = system.main;
+                main.stopAction = ParticleSystemStopAction.Callback;
+                if(system.GetComponent<ParticleCallback>())
+                {
+                    system.GetComponent<ParticleCallback>().callback = () =>
+                    {
+                        activated = false;
+                    };
+                }
             }
 
             foreach (Transform child in transform.GetComponentsInChildren<Transform>(true))

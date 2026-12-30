@@ -999,12 +999,12 @@ MonoBehaviour:
   speed: 10
   force: {x: 5, y: 5}
   center: {fileID: 8561050354721723234}
+  direction: {x: -1, y: 0}
   torqueStrength: 200
   angularDrag: 2
   maxAngularSpeed: 360
   eyes:
   - {fileID: 9126498338263900293}
-  direction: {x: -1, y: 0}
   antennaSprite: {fileID: 6502445370370534892}
   damagedAntenna: {fileID: -250142943, guid: 3d131dbd74e509847882058a49298b04, type: 3}
   antennaPosition: {x: 1.6, y: 0.33, z: 0}
@@ -1363,6 +1363,10 @@ PrefabInstance:
     - target: {fileID: 4306488877223958017, guid: 6c6e7b7db345a2b4bb51b8e5defdb702, type: 3}
       propertyPath: m_Name
       value: ImpactCritical
+      objectReference: {fileID: 0}
+    - target: {fileID: 6651247000163292862, guid: 6c6e7b7db345a2b4bb51b8e5defdb702, type: 3}
+      propertyPath: stopAction
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6949333960221029715, guid: 6c6e7b7db345a2b4bb51b8e5defdb702, type: 3}
       propertyPath: m_SortingLayer

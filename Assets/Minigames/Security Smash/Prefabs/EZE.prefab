@@ -1154,6 +1154,7 @@ MonoBehaviour:
   speed: 5
   force: {x: 5, y: 5}
   center: {fileID: 0}
+  direction: {x: -1, y: 0}
   torqueStrength: 200
   angularDrag: 2
   maxAngularSpeed: 360
@@ -1161,6 +1162,7 @@ MonoBehaviour:
   - {fileID: 58584813976815921}
   launch: {fileID: 7400000, guid: 8c5c010ac57a0a04ab2f4caf6113528d, type: 2}
   landY: -3.2
+  landSFX: {fileID: 8300000, guid: 8ba919be332c01a4aa4e59d4601677d8, type: 3}
   hitSFX: {fileID: 8300000, guid: ef424418b0e02214c90d195731d61d3a, type: 3}
   innards: {fileID: 5500353724660756961}
   dodge: {fileID: 7400000, guid: acddb94f9b6f7084dbfddec4829a0446, type: 2}

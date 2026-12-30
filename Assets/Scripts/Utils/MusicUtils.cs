@@ -74,6 +74,7 @@ public static partial class SoundUtils
         audio.loop = false;
         MixerSettings.SetAudioGroup(audio, "SongSFX");
         if(parent != null) audioGO.transform.parent = parent;
+        audioGO.transform.localPosition = Vector3.zero;
         return audio;
     }
 }

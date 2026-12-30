@@ -2412,6 +2412,37 @@ RectTransform:
   m_AnchoredPosition: {x: -111.7, y: -68.254}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1588181969
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1588181970}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1588181970
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588181969}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1606132530
 GameObject:
   m_ObjectHideFlags: 0
@@ -2768,9 +2799,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   minigameName: Starborn.GreatEscape
   conductor: {fileID: 1877951079}
-  autoPlay: 0
+  autoPlay: 1
   isTutorial: 0
-  song: {fileID: 8300000, guid: eed1b2d9f284b774c8893b8e84542512, type: 3}
+  song: {fileID: 8300000, guid: 483d0936d9ee3aa49b41f03719ca3ce4, type: 3}
   tutorialSong: {fileID: 0}
   caller: bugz
   paused: 0
@@ -2808,7 +2839,7 @@ MonoBehaviour:
       length: 8
       loops: 1
     setBPM: 1
-    bpm: 120
+    bpm: 148
   checkChartings: []
   tutorial:
     lines: []
@@ -2834,7 +2865,7 @@ MonoBehaviour:
   layout: {fileID: 707816500}
   obstacleParent: {fileID: 649447449}
   blip: {fileID: 0}
-  interval: 2
+  interval: 3
 --- !u!114 &1877951079
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2988,3 +3019,4 @@ SceneRoots:
   - {fileID: 1534897161}
   - {fileID: 552519265}
   - {fileID: 1245097662}
+  - {fileID: 1588181970}

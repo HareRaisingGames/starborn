@@ -7,8 +7,6 @@ namespace Starborn.SecuritySmash
 {
     public class POTS : SecurityDroid
     {
-        [HideInInspector]
-        public Vector2 direction = Vector3.left;
         public Vector2 position => transform.position;
         [Header("Antenna")]
         public SpriteRenderer antennaSprite;
@@ -47,10 +45,10 @@ namespace Starborn.SecuritySmash
             base.Update();
             motionSpeed = Mathf.Lerp(motionSpeed, finalSpeed, Time.deltaTime);
             if (move && !dead)
-                transform.Translate(direction * motionSpeed * Time.deltaTime);
+                transform.Translate(direction * totalSpeed * Time.deltaTime);
         }
 
-        public void SetPosition(float xPos)
+        public override void SetPosition(float xPos, float yPos = 0)
         {
             float cameraHeight = Camera.main.orthographicSize * 2f;
             float cameraWidth = cameraHeight * Camera.main.aspect;
@@ -62,7 +60,11 @@ namespace Starborn.SecuritySmash
 
             float y = (float)(random.NextDouble() * (bounds.max.y - (bounds.max.y + bounds.min.y) / 2) + (bounds.max.y + bounds.min.y) / 2);
             transform.position = new Vector3(xPos, y, transform.position.z);
+
+            base.SetPosition(xPos, y);
         }
+        [HideInInspector]
+        public bool setPosOnce;
 
         public override void Half()
         {
@@ -98,12 +100,24 @@ namespace Starborn.SecuritySmash
                 // AddImpulseTorque(Vector3.forward * torqueStrength);
                 AddTorque(Vector3.back  * torqueStrength);
             }
-
+            if(container != null)
+            {
+                container.transform.parent = transform.parent;
+            }
 
             // TweenManager.AngleTween(gameObject, 0f, -360f, 0.5f, Eases.EaseInOutQuad);
             // AddTorque(Vector3.back  * torqueStrength);
 
             // AddImpulseTorque(Vector3.forward * torqueStrength);
+        }
+
+        public override void Reassemble()
+        {
+            if(container != null)
+            {
+                container.transform.parent = transform;
+            }
+            base.Reassemble();
         }
 
         public override void HasDied()
@@ -131,6 +145,15 @@ namespace Starborn.SecuritySmash
 
             foreach (ParticleSystem system in explosions)
             {
+                var main = system.main;
+                main.stopAction = ParticleSystemStopAction.Callback;
+                if(system.GetComponent<ParticleCallback>())
+                {
+                    system.GetComponent<ParticleCallback>().callback = () =>
+                    {
+                        activated = false;
+                    };
+                }
                 system.Play();
             }
 
@@ -141,6 +164,16 @@ namespace Starborn.SecuritySmash
                     child.gameObject.SetActive(false);
                 }
             }
+
+            if(container != null)
+            {
+                container.transform.parent = transform.parent;
+            }
+
+            // void OnParticleSystemStopped()
+            // {
+            //     Debug.Log("Particle system finished!");
+            // }
         }
     }
 }
